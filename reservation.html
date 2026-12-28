@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reserve a table | NAIVEDYA</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Figtree:wght@400;500;700&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html"
+          >NAIVEDYA<small>South Indian kitchen</small></a
+        >
+        <nav>
+          <a href="index.html">Home</a><a href="menu.html">Menu</a
+          ><a href="offers.html">Offers</a
+          ><a href="reservation.html" aria-current="page">Reserve a table</a
+          ><a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="banner">
+        <figure class="ph" data-n="Chicken biryani">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Sindhi%20Biryani.JPG?width=1600"
+            alt="Chicken biryani"
+            onerror="this.remove()"
+          />
+        </figure>
+        <div class="wrap">
+          <h1>Reserve a table</h1>
+          <p>Save your seat for a relaxed meal.</p>
+        </div>
+      </div>
+      <section class="wrap split">
+        <div>
+          <figure class="ph" data-n="South Indian meals">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20traditional%20south%20Indian%20home%20cooked%20meal.jpg?width=800"
+              alt="South Indian meals"
+              loading="lazy"
+              onerror="this.remove()"
+            />
+          </figure>
+          <p>Bookings are for up to 20 guests.</p>
+        </div>
+        <form id="res" class="panel" novalidate>
+          <label>Name <input id="name" autocomplete="name" /></label
+          ><label
+            >Phone
+            <input id="phone" type="tel" placeholder="10-digit mobile" /></label
+          ><label>Date <input id="date" type="date" /></label
+          ><label
+            >Guests <input id="guests" type="number" min="1" max="20" /></label
+          ><button>Reserve table</button>
+          <p id="msg" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap cols">
+        <div>
+          <p class="brand">NAIVEDYA</p>
+          <p>Tiffin, meals and filter coffee in Mysuru.</p>
+        </div>
+        <div>
+          <h3>Hours</h3>
+          <p>Mon to Fri: 7 am to 10 pm<br />Weekends: 7 am to 11 pm</p>
+        </div>
+        <div>
+          <h3>Visit</h3>
+          <p>Sayyaji Rao Road, Mysuru<br />90000 00000</p>
+          <p><a href="contact.html#credits">Photo credits</a></p>
+        </div>
+      </div>
+      <p class="wrap fine">
+        <span id="clock"></span>. College project: address, phone and reviews
+        are sample content.
+      </p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
